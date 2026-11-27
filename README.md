@@ -26,7 +26,7 @@
   <li>Tipografia</li>
   <li>Fotografia</li>
 </ul>
-  <footer><p>© 2026 [seu nome]</p></footer>
+  <footer><p>© 2026 Nievinski </p></footer>
 </body>
 </html>
 
